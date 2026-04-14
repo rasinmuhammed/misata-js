@@ -1,0 +1,32 @@
+{
+  "name": "misata-js",
+  "version": "0.1.0",
+  "description": "Generate realistic multi-table synthetic data from natural language",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "types": "./index.d.ts"
+    }
+  },
+  "scripts": {
+    "test": "node test.js"
+  },
+  "keywords": [
+    "synthetic-data",
+    "fake-data",
+    "test-data",
+    "data-generation",
+    "mock-data"
+  ],
+  "author": "Muhammed Rasin",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/rasinmuhammed/misata"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
